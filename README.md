@@ -42,7 +42,7 @@ ln -s "$(pwd)/code-skills/skills/<skill-name>" ~/.claude/skills/<skill-name>
 
 | 名称 | 说明 |
 |------|------|
-| `example-skill` | 模板示例，新建 skill 时拷贝这个开头 |
+| [`ai-coding-collaboration`](skills/ai-coding-collaboration) | AI 辅助开发的协作清单。10 个开发阶段，每阶段标出"人必须干"的事，防止把判断力外包给 AI。 |
 
 ## License
 
